@@ -14,6 +14,8 @@ YAML形式で書かれたデータファイルと、YAMLもしくはテキスト
 
 [ikasam](https://github.com/ikasam)さんが、[Dockerを使う実行環境](https://github.com/ikasam/docker-yaml_cv)を作ってくださっています。Docker環境がある方はいろいろインストールしなくても`git clone`して`docker-compose up`するだけでPDFが作成されるので便利です。
 
+ローカルに Ruby・Bundler やフォント環境を用意せずに試したい場合は、[ブラウザ上でYAMLデータとスタイルから履歴書PDFを作成する](https://socialistic.ai/ja/skill/yaml-cv-4376fc?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)こともできます（`data.yaml` と `style.txt` / `academic.txt` 相当の指定で動作確認が可能で、公的な様式・規格や審査通過を保証するものではありません）。
+
 ### 必要なライブラリ等
 
 このリポジトリを利用して、ローカルで運用するためには、Rubyの実行環境と以下のライブラリ、フォントが必要になります。
